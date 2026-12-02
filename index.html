@@ -17,6 +17,12 @@
   body { margin: 0; font-family: 'Fira Sans', Arial, sans-serif; }
   a { color: #005EB8; }
   a:hover { color: #003087; }
+  @media (max-width: 760px) {
+    [style*="grid-template-columns"] { grid-template-columns: minmax(0, 1fr) !important; }
+    [style*="grid-row"], [style*="grid-column"] { grid-row: auto !important; grid-column: auto !important; }
+    img, iframe, video { max-width: 100%; }
+    a[href^="mailto:"], span, p { overflow-wrap: anywhere; }
+  }
 </style>
 </helmet>
 
