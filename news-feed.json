@@ -1,26 +1,26 @@
 {
-  "updated": "12 October 2026",
+  "updated": "2 December 2026",
   "items": [
     {
-      "headline": "GMC survey finds many locally employed and SAS doctors face bullying but fear speaking up",
-      "summary": "A survey of more than 10,500 doctors found 23% of locally employed and 31% of SAS doctors had experienced or witnessed bullying or harassment. Most who did not report felt it would make no difference.",
-      "source": "General Medical Council",
-      "date": "8 Oct 2026",
-      "url": "https://www.gmc-uk.org/news/news-archive/thousands-of-doctors-face-bullying-and-discrimination-but-fear-speaking-out"
+      "headline": "GMC reports more doctors not working in UK practice after foundation training",
+      "summary": "A General Medical Council report found that 21% of doctors who completed foundation training were not working as doctors in the UK a year later, up from 11% in 2020.",
+      "source": "ITV News",
+      "date": "2 Dec 2026",
+      "url": "https://www.itv.com/news/2026-12-01/concern-over-rise-in-early-career-doctors-not-working-after-initial-training"
     },
     {
-      "headline": "Using AI-assisted moderation to expand virtual reality healthcare simulation capacity",
-      "summary": "An article argues AI can reduce facilitator workload in VR simulation, freeing educators to focus on learner performance and debriefing, while keeping faculty in control and piloting on a small scale.",
-      "source": "HealthySimulation.com",
-      "date": "6 Oct 2026",
-      "url": "https://www.healthysimulation.com/?p=209944"
+      "headline": "CQC maternity survey 2026 shows improvements but concerns remain",
+      "summary": "The survey of 16,759 people showed improvements on 2025, especially in communication. However, 17% said a concern raised during labour and birth was not taken seriously.",
+      "source": "Care Quality Commission",
+      "date": "26 Nov 2026",
+      "url": "https://www.cqc.org.uk/publications/surveys/maternity-survey"
     },
     {
-      "headline": "Which? calls for a private dentistry ombudsman as ONS data shows high patient satisfaction",
-      "summary": "Which? surveyed people who had already had a problem with private dental care and called for an independent ombudsman. The BDA says that sample is not representative; ONS data shows 93.5% of private and 89.9% of NHS patients satisfied.",
-      "source": "Dentistry.co.uk",
-      "date": "6 Oct 2026",
-      "url": "https://dentistry.co.uk/2026/10/06/which-investigation-condemns-private-dentistry-despite-93-patient-satisfaction-rate"
+      "headline": "Torbay Hospital introduces heart simulator for ultrasound training",
+      "summary": "Clinicians at Torbay Hospital are using a HeartWorks simulation model to practise heart ultrasound scans and recognise conditions away from the bedside.",
+      "source": "Mid-Devon Advertiser",
+      "date": "26 Nov 2026",
+      "url": "https://www.middevonadvertiser.co.uk/news/torbay-hospital-torbay-and-south-devon-nhs-foundation-trust-975704"
     }
   ]
 }
