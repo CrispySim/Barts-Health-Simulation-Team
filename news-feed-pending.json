@@ -1,4 +1,26 @@
 {
-  "generated": "",
-  "items": []
+  "generated": "2 December 2026",
+  "items": [
+    {
+      "headline": "GMC reports more doctors not working in UK practice after foundation training",
+      "summary": "A General Medical Council report found that 21% of doctors who completed foundation training were not working as doctors in the UK a year later, up from 11% in 2020.",
+      "source": "ITV News",
+      "date": "2 Dec 2026",
+      "url": "https://www.itv.com/news/2026-12-01/concern-over-rise-in-early-career-doctors-not-working-after-initial-training"
+    },
+    {
+      "headline": "CQC maternity survey 2026 shows improvements but concerns remain",
+      "summary": "The survey of 16,759 people showed improvements on 2025, especially in communication. However, 17% said a concern raised during labour and birth was not taken seriously.",
+      "source": "Care Quality Commission",
+      "date": "26 Nov 2026",
+      "url": "https://www.cqc.org.uk/publications/surveys/maternity-survey"
+    },
+    {
+      "headline": "Torbay Hospital introduces heart simulator for ultrasound training",
+      "summary": "Clinicians at Torbay Hospital are using a HeartWorks simulation model to practise heart ultrasound scans and recognise conditions away from the bedside.",
+      "source": "Mid-Devon Advertiser",
+      "date": "26 Nov 2026",
+      "url": "https://www.middevonadvertiser.co.uk/news/torbay-hospital-torbay-and-south-devon-nhs-foundation-trust-975704"
+    }
+  ]
 }
