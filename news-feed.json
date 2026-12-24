@@ -1,6 +1,27 @@
 {
-  "updated": "2 December 2026",
+  "updated": "24 December 2026",
   "items": [
+    {
+      "headline": "GMC: physician associate and anaesthesia associate titles now protected",
+      "summary": "Since 13 December, only people registered with the GMC can use the titles physician associate or anaesthesia associate in the UK. In a letter to stakeholders on 16 December, the GMC said more than 5,000 PAs and AAs have joined the register since December 2024, and 39 courses have been approved. The Department of Health and Social Care consulted on renaming the physician assistant role. The GMC says the outcome hasn't been published and the law hasn't changed. It has also updated the introduction to Good medical practice and its patient guide to clarify the differences between doctors, PAs and AAs. For simulation teams, scenarios on delegation and accountability are worth a look.",
+      "source": "General Medical Council",
+      "date": "16 Dec 2026",
+      "url": "https://www.gmc-uk.org/news/news-archive/an-update-on-the-regulation-of-physician-associates-and-anaesthesia-associates"
+    },
+    {
+      "headline": "NMC opens consultation on a draft new Code",
+      "summary": "The Nursing and Midwifery Council has opened a 12-week consultation on a draft new Code, its first major review since 2015. The consultation runs until 9 March 2027, and the final Code is expected to take effect in April 2028. The draft has 113 standards, up from 106. Themes include anti-racism, the safe and responsible use of AI, escalating concerns and challenging unsafe care. Escalation and AI use are both natural fits for simulation scenarios.",
+      "source": "Nursing and Midwifery Council",
+      "date": "15 Dec 2026",
+      "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-proposes-stronger-standards-on-anti-racism-patient-safety-and-ai-use-in-draft-new-code/"
+    },
+    {
+      "headline": "NMC: simulated practice can count towards midwifery practice hours",
+      "summary": "The Nursing and Midwifery Council's governing Council has approved changes to practice learning. In pre-registration midwifery, simulated practice learning can now contribute towards practice hours for rare and hard-to-achieve proficiencies. It must meet the Standards for Student Supervision and Assessment, so supervision and assessment in simulation need the same rigour as on placement. The change is phased. Early adoption is possible from September 2027, and all programmes are expected to align by September 2029. For simulation teams, this raises the question of whether a given session is good enough to count, not just whether simulation is useful.",
+      "source": "Nursing and Midwifery Council",
+      "date": "25 Nov 2026",
+      "url": "https://www.nmc.org.uk/news/news-and-updates/nmc-taking-forward-key-proposals-to-strengthen-practice-learning/"
+    },
     {
       "headline": "GMC reports more doctors not working in UK practice after foundation training",
       "summary": "A General Medical Council report found that 21% of doctors who completed foundation training were not working as doctors in the UK a year later, up from 11% in 2020.",
